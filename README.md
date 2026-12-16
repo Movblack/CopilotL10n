@@ -115,7 +115,7 @@ copilot-desktop-l10n/
 │  │  ├─ launcher.py         # 启动器：CDP 连接、词典注入与后台回写
 │  │  ├─ translator.py       # 在线翻译服务：批量、缓存与线程安全
 │  │  ├─ process_lock.py     # 单实例互斥体与已有窗口唤醒
-│  │  └─ ui_i18n.py          # 补丁器界面词条与目标语言包登记
+│  │  └─ ui_i18n.py         # 补丁器界面词条与目标语言包登记
 │  └─ ui/
 │     ├─ app.py             # tkinter 图形界面
 │     └─ tray.py            # 系统托盘常驻管理
